@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#17213a" />
+    <meta name="description" content="Mini-game- is a daily arcade of word puzzles, crosswords, and golf holes." />
+    <title>Mini-game- — Daily puzzles & mini-games</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2317213a'/%3E%3Ccircle cx='20' cy='20' r='7' fill='%23ff6b5f'/%3E%3Ccircle cx='44' cy='20' r='7' fill='%23ffd166'/%3E%3Ccircle cx='20' cy='44' r='7' fill='%234ecdc4'/%3E%3Ccircle cx='44' cy='44' r='7' fill='%23f7f7fb'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#home" aria-label="Mini-game- home">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span>Mini-game-</span>
+        </a>
+        <nav class="game-nav" aria-label="Game navigation">
+          <a href="#word" data-nav="word">Word Rush</a>
+          <a href="#mini" data-nav="mini">Mini</a>
+          <a href="#midi" data-nav="midi">Midi</a>
+          <a href="#big" data-nav="big">Big</a>
+          <a href="#krillion" data-nav="krillion">Krillion</a>
+          <a href="#golf" data-nav="golf">Daily Holes</a>
+        </nav>
+      </div>
+    </header>
+    <main id="app" tabindex="-1"></main>
+    <footer class="site-footer">
+      <span>Mini-game-</span>
+      <span>Fresh puzzles daily. Progress stays on this device.</span>
+    </footer>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
