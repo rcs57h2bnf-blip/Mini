@@ -1,4 +1,5 @@
 import { CROSSWORDS } from './data/crosswords.js';
+import { mountCategoryGame } from './games/categories.js';
 import { mountCrossword } from './games/crossword.js';
 import { mountGolfGame } from './games/golf.js';
 import { mountWordGame } from './games/word.js';
@@ -16,6 +17,15 @@ const CARDS = [
     icon: 'W',
     color: 'coral',
     meta: 'Daily challenge',
+  },
+  {
+    id: 'categories',
+    title: 'Krillion Categories',
+    label: 'CATEGORY GAME',
+    description: 'Name something that fits. Safe answers score 100; legendary finds earn 1,000.',
+    icon: '?',
+    color: 'teal',
+    meta: '5 categories · rarity scoring',
   },
   {
     id: 'mini',
@@ -73,7 +83,7 @@ function renderHome() {
       <div class="hero-copy">
         <p class="eyebrow light">Your daily arcade</p>
         <h1>Pick a puzzle.<br />Play a little.</h1>
-        <p class="hero-description">Word games, crosswords of every size, and a tiny daily golf course. No downloads, no noise—just one more round.</p>
+        <p class="hero-description">Word games, rarity-scored categories, crosswords of every size, and a tiny daily golf course. No downloads, no noise—just one more round.</p>
         <div class="hero-actions">
           <a class="button button-accent" href="#golf">Play today’s hole <span aria-hidden="true">→</span></a>
           <a class="button button-ghost" href="#word">Try Word Rush</a>
@@ -107,7 +117,7 @@ function renderHome() {
       <div class="section-heading">
         <div>
           <p class="eyebrow">Choose your challenge</p>
-          <h2 id="library-title">Six ways to play</h2>
+          <h2 id="library-title">Seven ways to play</h2>
         </div>
         <p>Progress saves automatically on this device.</p>
       </div>
@@ -149,6 +159,9 @@ function renderRoute() {
   } else if (route === 'golf') {
     document.title = 'Daily Holes — Mini-game-';
     cleanup = mountGolfGame(app);
+  } else if (route === 'categories') {
+    document.title = 'Krillion Categories — Mini-game-';
+    cleanup = mountCategoryGame(app);
   } else if (CROSSWORDS[route]) {
     document.title = `${CROSSWORDS[route].name} — Mini-game-`;
     cleanup = mountCrossword(app, CROSSWORDS[route]);
